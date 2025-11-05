@@ -1,0 +1,40 @@
+{
+    "compilerOptions": {
+        "baseUrl": "./",
+        "paths": {
+            "@assets/*": [
+                "src/assets/*"
+            ],
+            "@components/*": [
+                "src/components/*"
+            ],
+            "@screens/*": [
+                "src/screens/*"
+            ],
+            "@services/*": [
+                "src/services/*"
+            ],
+            "@store/*": [
+                "src/store/*"
+            ],
+            "@utils/*": [
+                "src/utils/*"
+            ],
+            "@models/*": [
+                "src/models/*"
+            ],
+            "@hooks/*": [
+                "src/hooks/*"
+            ],
+            "@saga/*": [
+                "src/saga/*"
+            ],
+            "@contexts/*": [
+                "src/contexts/*"
+            ],
+            "@constant/*": [
+                "src/constant/*"
+            ]
+        }
+    }
+}

@@ -1,0 +1,31 @@
+export default interface VoidRefundMatchingModel {
+    id: string;
+    dateAndTime: string;
+    billerMerchantId: string;
+    billerName: string;
+    merchantName: string;
+    payeeAccountNumber: string;
+    sendingBankCode: string;
+    paymentMethod: string;
+    amount: string;
+    reverseAmount: string;
+    totalRefundAmount: string;
+    billPaymentRef1: string;
+    billPaymentRef2: string;
+    billPaymentRef3: string;
+    qrId: string;
+    companyId: string;
+    transactionId: string;
+    eventRQUID: string
+    currencyCode: string;
+    terminalId: string;
+    invoice: string;
+    authorizeCode: string;
+    channelCode: string;
+    consumerPan: string;
+    payerName: string;
+    productCode?: string;
+    status: string;
+    statusDescTh: string
+    statusDescEn: string;
+}

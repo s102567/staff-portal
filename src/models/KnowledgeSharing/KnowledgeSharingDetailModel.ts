@@ -1,0 +1,31 @@
+export default interface KnowledgeSharingDetailModel {
+    code: string;
+    titleTh: string;
+    titleEn: string;
+    descTh: string;
+    descEn: string;
+    moreDetailTh: string;
+    moreDetailEn: string;
+    categoryCode: string
+    categoryNameTh: string;
+    categoryNameEn: string;
+    activeStatus: string;
+    seq: string;
+    imagePath: string;
+    downloadPath: string;
+    imageFilePath: string;
+    imageFileName: string;
+    downloadFilePath: string;
+    downloadFileName: string;
+    urlLink: string;
+    linkUrl: string;
+    effectiveDate: string;
+    expiryDate: string;
+    transactionId: string;
+    formatType: string;
+    displayUrlTh: string;
+    displayUrlEn: string;
+    vdoLink: string;
+    vdoName: string;
+    externalLink: string;
+}

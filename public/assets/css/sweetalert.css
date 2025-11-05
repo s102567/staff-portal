@@ -1,0 +1,15 @@
+.sweetalert-overflow-hidden h2 {
+    font-size: 28px !important;
+}
+
+.btn.btn-lg.btn-primary.sweety-confirm-btn:hover {
+    background-color: #462278 !important;
+}
+
+.btn.btn-lg.btn-primary:focus-visible {
+    outline: 0 !important;
+}
+
+.btn.btn-lg.btn-link.sweety-cancel-btn:hover {
+    background-color: #464646 !important;
+}

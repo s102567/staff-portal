@@ -1,0 +1,90 @@
+.sun-editor-editable *,
+.sun-editor * {
+    font-family: 'PSL Kittithada Pro';
+    line-height: 26px;
+    letter-spacing: "0.6px";
+}
+
+.sun-editor {
+    border: 0;
+    border-color: #CED4DA;
+    border-radius: 0 0 5px 5px;
+}
+
+.sun-editor .se-dialog *,
+.sun-editor .se-dialog button,
+.sun-editor .se-dialog input,
+.sun-editor .se-dialog label,
+.sun-editor .se-dialog .se-dialog-inner .se-dialog-header .se-modal-title,
+.sun-editor .se-dialog .se-dialog-inner .se-dialog-form .se-input-control,
+.sun-editor .se-dialog .se-dialog-inner .se-dialog-form .se-input-form,
+.sun-editor .se-dialog .se-dialog-inner .se-link-preview,
+.sun-editor .se-dialog .se-dialog-inner .se-dialog-form .se-video-ratio {
+    font-size: 20px;
+}
+
+.sun-editor .se-dialog .se-dialog-inner .se-link-preview {
+    max-height: 20px;
+}
+
+.sun-editor input:focus,
+.sun-editor select:focus,
+.sun-editor textarea:focus {
+    border-color: #9d76ea;
+    box-shadow: rgb(222, 205, 255) 0px 0px 0px 2px;
+}
+
+.sun-editor .se-toolbar {
+    background-color: white;
+    outline: 0;
+    box-shadow: 0px 3.75998px 11.28px rgba(0, 0, 0, 0.0503198), 0px 2.01027px 6.0308px rgba(0, 0, 0, 0.0417275), 0px 1.12694px 3.38082px rgba(0, 0, 0, 0.035), 0px 0.598509px 1.79553px rgba(0, 0, 0, 0.0282725), 0px 0.249053px 0.747159px rgba(0, 0, 0, 0.0196802);
+}
+
+.sun-editor .se-wrapper .se-wrapper-inner {
+    border: 1px solid #CED4DA;
+    border-top: 0;
+    border-radius: 0 0 5px 5px;
+}
+
+.sun-editor .se-resizing-bar {
+    display: none;
+}
+
+.sun-editor .se-btn-tray {
+    padding: 8px 3px 0;
+}
+
+.sun-editor .se-btn-module-border {
+    margin-left: 8px;
+    margin-right: 8px;
+    border: 0;
+}
+
+.sun-editor .se-btn-select.se-btn-tool-size {
+    border: 1px solid #CED4DA;
+}
+
+.se-dialog-image>.se-dialog-tabs {
+    display: none;
+}
+
+.sun-editor .se-list-layer {
+    max-height: 200px !important;
+    height: unset;
+}
+
+.sun-editor .se-btn-select,
+.se-btn-list {
+    font-size: 16px !important;
+}
+
+.sun-editor .se-btn *,
+.sun-editor .se-controller .se-btn-group button *,
+.sun-editor .se-tooltip {
+    font-size: 18px;
+    letter-spacing: 1px;
+}
+
+.sun-editor .se-dialog .se-dialog-inner .se-link-preview {
+    max-height: 30px;
+}

@@ -1,0 +1,41 @@
+@font-face {
+    font-family: 'PSL Kittithada Pro';
+    src: url('../font/PSLxKittithada/PSLxKittithada.ttf') format('truetype');
+    font-style: normal;
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: 'PSL Kittithada Pro';
+    src: url('../font/PSLxKittithada/PSLxKittithada_Bold.ttf') format('truetype');
+    font-style: normal;
+    font-weight: 700;
+}
+
+@font-face {
+    font-family: 'PSL Kittithada Pro';
+    src: url('../font/PSLxKittithada/PSLxKittithada_Italic.ttf') format('truetype');
+    font-style: italic;
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: 'PSL Kittithada Pro';
+    src: url('../font/PSLxKittithada/PSLxKittithada_BoldItalic.ttf') format('truetype');
+    font-style: italic;
+    font-weight: 700;
+}
+
+@font-face {
+    font-family: 'RSU_Regular';
+    src: url('../font/rsu/RSU_Regular.ttf') format('truetype');
+    font-style: normal;
+    font-weight: 600;
+}
+
+@font-face {
+    font-family: 'RSU_Bold';
+    src: url('../font/rsu/RSU_BOLD.ttf') format('truetype');
+    font-style: normal;
+    font-weight: 600;
+}

@@ -1,0 +1,33 @@
+export interface ApproveMerchantReportProfileInquiryModel {
+    transactionId: string;
+    merchantCenterId: string;
+    merchantCenterNameTh: string;
+    merchantCenterNameEn: string;
+    ipAddress: string[];
+    oldIpAddress: string[];
+    profileChangeFlag: boolean;
+    createDate: string;
+    createBy: string;
+    publicKeyFileName: string;
+    keyChangeFlag: boolean;
+    event: string;
+    eventDescTh: string;
+    eventDescEn: string;
+    emailAlert: string[];
+    oldEmailAlert: string[];
+    path: string;
+    corpCode: string;
+    jobName: string;
+    status: string;
+    statusDescTh: string;
+    statusDescEn: string;
+    suggestion: string;
+    firewallFlag: boolean;
+    updateFirewallDate: string;
+    ftpFlag: boolean;
+    updateFtpDate: string;
+    updateDate: string;
+    updateBy: string;
+    approveDate: string;
+    approveBy: string;
+}
